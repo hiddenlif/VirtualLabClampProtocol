@@ -12,6 +12,14 @@ All scientific specimens, measurements and instrument conditions are synthetic. 
 - `app/`: public scientific model, documentation and disclosed practice inputs where supplied.
 - `Dockerfile`: the task's original dependency environment.
 
+## Package status
+
+| Stage | What to expect |
+|---|---|
+| On download | The task, the public model and the self-check. No protocol is included, so the self-check stops with a missing-file error for `protocol.json`. |
+| After you create `app/protocol.json` | The self-check prints the public scientific metrics as JSON. It does not report a pass or fail. |
+| Private | The acceptance thresholds and the grader. |
+
 ## Use
 
 Build the environment with `docker build -t virtual-lab-clamp .`.
@@ -24,10 +32,12 @@ docker run --rm -v "$PWD/app":/app virtual-lab-clamp python3 /app/selfcheck.py
 
 The public evaluator reports scientific metrics. Final acceptance thresholds and the grading harness are private.
 
-## Execution evidence
+## Private reference result, 2026-10-24
+
+This result depends on private files and cannot be reproduced from this checkout.
 
 On 2026-10-24 this published repository was run end to end: with the private reference installed in `app/`, the protocol written by the private reference optimizer in the task image passed all five grader checks (reward 1); the unchanged starter, with no protocol, scored 0. A historical clean-extraction run of the source version also passed. These are local reference results in Docker, not blind solver results or platform approval.
 
 ## Reference and verifier
 
-Reference implementations, held-out cases, expected results and grading code are kept in the private repository `science-task-solutions`, under `VirtualLabClampProtocol/`. They are excluded from this public repository. The public practice inputs and worked examples remain public by design.
+The reference solution, held-out cases and grading code remain private. The public package contains only the materials intended for participants.
