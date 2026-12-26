@@ -1,6 +1,24 @@
-# Simulation Design Task: Voltage-Clamp Protocol Optimization
+<h1>
+<picture>
+  <source media="(max-width: 560px) and (prefers-color-scheme: dark)" srcset="docs/repository/cover-phone-dark.svg">
+  <source media="(max-width: 560px)" srcset="docs/repository/cover-phone.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="docs/repository/cover-dark.svg">
+  <img src="docs/repository/cover.svg" width="100%" alt="Simulation Design Task: Voltage-Clamp Protocol Optimization. Schematic drawing of a squared, stepped trace on a faint grid, from an open circle at the start to a solid square at the end">
+</picture>
+</h1>
 
-Design an ordered voltage-clamp protocol for a synthetic ion-channel model. Candidate protocols produce simulated currents and information metrics across four disclosed cell variants. This is prospective protocol optimization rather than a closed-loop acquisition campaign.
+<p align="center"><a href="TASK.md"><b>Task</b></a> · <a href="#package-status"><b>Status</b></a> · <a href="#use"><b>Run</b></a> · <a href="app/"><b>Files</b></a></p>
+
+Design an ordered voltage-clamp protocol for a synthetic ion-channel model. Candidate protocols produce simulated currents and information metrics across four disclosed cell variants. The protocol is fixed in advance. The simulation does not support closed-loop acquisition.
+
+<picture>
+  <source media="(max-width: 560px) and (prefers-color-scheme: dark)" srcset="docs/repository/guide-phone-dark.svg">
+  <source media="(max-width: 560px)" srcset="docs/repository/guide-phone.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="docs/repository/guide-dark.svg">
+  <img src="docs/repository/guide.svg" width="100%" alt="Scope of the simulation. 4 variants, public model. 5 checks, private grader.">
+</picture>
+
+**On download.** The public model covers four simulated variants. The self-check expects a protocol file, which the starter omits.
 
 **Task type:** Simulation-based experimental design. **Source version:** 1.0.1.
 
@@ -36,7 +54,7 @@ The public evaluator reports scientific metrics. Final acceptance thresholds and
 
 This result depends on private files and cannot be reproduced from this checkout.
 
-On 2026-10-24 this published repository was run end to end: with the private reference installed in `app/`, the protocol written by the private reference optimizer in the task image passed all five grader checks (reward 1); the unchanged starter, with no protocol, scored 0. A historical clean-extraction run of the source version also passed. These are local reference results in Docker, not blind solver results or platform approval.
+On 2026-10-24 this published repository was run end to end: with the private reference installed in `app/`, the protocol written by the private reference optimizer in the task image passed all five grader checks (reward 1); the unchanged starter, with no protocol, scored 0. A historical clean-extraction run of the source version also passed. The reference ran locally in Docker. These results establish neither blind solver performance nor platform approval.
 
 ## Reference and verifier
 
